@@ -1,0 +1,6 @@
+https://www.google.com
+http://192.168.10.5/login/verify-account
+https://paypal.com.secure-login.account-update.example.ru/signin
+https://bit.ly/free-bonus
+https://github.com/SidharthMonangi
+http://my-bank-secure.example.com/update
